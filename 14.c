@@ -21,3 +21,6 @@ int main(int argc,char const *argv[])
 
     return 0;
 }
+//这样需要遍历所有的枚举量或者需要建立一个用枚举量做下标的数组的时候很方便
+//声明枚举值的时候可以指定值
+//enum color{red=1,yellow,green = 5,};
